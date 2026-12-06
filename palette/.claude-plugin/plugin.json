@@ -2,6 +2,6 @@
   "name": "palette",
   "version": "0.1.0",
   "license": "MIT",
-  "description": "Color panel: open it with /palette or the right-click menu, click a swatch, pick a preset or enter hex codes, and the theme applies instantly",
+  "description": "調色面板：用 /palette 或右鍵選單打開，點色塊、選高級預設配色或輸入色碼，即時套用介面主題",
   "types": "./types/index.d.ts"
 }

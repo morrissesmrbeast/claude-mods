@@ -1,34 +1,34 @@
 # claude-mods
 
-Two interface mods for Claude Code:
+兩個 Claude Code 的介面 mod（英文版：[claude-mods-en](https://github.com/morrissesmrbeast/claude-mods-en)）：
 
-| Mod | What it does |
+| mod | 內容 |
 | --- | --- |
-| `palette` | Custom colors. Open the color panel with `/palette` or from the right-click menu, pick a preset or enter hex codes, and the theme applies right away. It also switches to a festive look for Christmas and Lunar New Year. |
-| `task-progress` | A task progress box above the prompt, with a little pixel pet that keeps you company while Claude works, celebrates when tasks are done, and shows hearts when you hover over it. |
+| `palette` | 自訂顏色。用 `/palette` 或右鍵選單打開調色面板，選預設配色或輸入色碼，即時套用主題；聖誕節和農曆新年會自動換裝 |
+| `task-progress` | 輸入框上方的任務進度框，加上一隻小像素寵物：工作時陪你、完成時慶祝，滑鼠移過去會冒愛心 |
 
-You can install either one on its own, but they work best together: the progress box follows the colors you set in `palette`.
+兩個可以分開裝，一起裝效果最好（進度框會跟著 palette 的配色）。
 
-## Install
+## 安裝
 
-Type these at the Claude Code prompt (one line per mod):
+在 Claude Code 的輸入框輸入（兩行各裝一個）：
 
 ```
 /plugin install palette --marketplace morrissesmrbeast/claude-mods
 /plugin install task-progress --marketplace morrissesmrbeast/claude-mods
 ```
 
-The first time, it asks whether to add the marketplace: answer `y`, then choose an install scope.
+第一次會問要不要加入 marketplace，回答 `y`，再選安裝範圍。
 
-From a shell:
+從終端機安裝：
 
 ```
 claude plugin install palette --marketplace morrissesmrbeast/claude-mods
 claude plugin install task-progress --marketplace morrissesmrbeast/claude-mods
 ```
 
-In the desktop app (where `/plugin` is not available): click **+** next to the prompt box → **Plugins** → **Add marketplace**, enter `morrissesmrbeast/claude-mods`, then click **Add plugin** and choose the mod.
+在桌面版 App（`/plugin` 不能用時）：點輸入框旁的 **+** → **Plugins** → **Add marketplace**，輸入 `morrissesmrbeast/claude-mods`，再按 **Add plugin** 選要裝的 mod。
 
-## License
+## 授權
 
-MIT, see [LICENSE](LICENSE).
+MIT，見 [LICENSE](LICENSE)。
