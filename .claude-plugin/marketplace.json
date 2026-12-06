@@ -1,0 +1,17 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "claude-mods" },
+  "description": "自訂顏色主題，以及任務進度框和小像素寵物",
+  "plugins": [
+    {
+      "name": "palette",
+      "source": "./palette",
+      "description": "調色面板：用 /palette 或右鍵選單打開，點色塊、選預設配色或輸入色碼，即時套用介面主題"
+    },
+    {
+      "name": "task-progress",
+      "source": "./task-progress",
+      "description": "在輸入框上方顯示任務進度框，旁邊有一隻會陪你工作的小像素寵物"
+    }
+  ]
+}

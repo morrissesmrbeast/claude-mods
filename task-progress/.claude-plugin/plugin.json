@@ -1,0 +1,7 @@
+{
+  "name": "task-progress",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "在輸入框上方顯示任務進度框，旁邊有一隻會陪你工作的小像素寵物",
+  "types": "./types/index.d.ts"
+}
