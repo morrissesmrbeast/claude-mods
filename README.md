@@ -9,6 +9,16 @@
 
 兩個可以分開裝，一起裝效果最好（進度框會跟著 palette 的配色）。
 
+## 截圖
+
+**palette：10 組預設配色**（也可以點色塊或輸入色碼自訂）
+
+![palette 的 10 組預設配色](docs/presets.png)
+
+**palette：動態背景**（聖誕節、農曆新年期間會自動換上）
+
+![palette 的四種動態背景：極光、燈籠、星空、雪花](docs/backgrounds.png)
+
 ## 安裝
 
 在 Claude Code 的輸入框輸入（兩行各裝一個）：
